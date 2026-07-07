@@ -1,0 +1,41 @@
+{
+  "generated_by": "ThreatSift (live mode)",
+  "log_file": "server_access.log",
+  "entries_analyzed": 76,
+  "incident_count": 2,
+  "incidents": [
+    {
+      "type": "BRUTE_FORCE",
+      "severity": "HIGH",
+      "ip": "185.220.101.45",
+      "reason": "6 failed login attempts (POST /login -> 401), threshold is 5",
+      "event_count": 12,
+      "threat_intel": {
+        "source": "MOCK (no API key configured)",
+        "malicious_votes": 51,
+        "total_engines": 94,
+        "reputation": "MALICIOUS",
+        "country": "N/A"
+      }
+    },
+    {
+      "type": "SQL_INJECTION",
+      "severity": "CRITICAL",
+      "ip": "45.155.205.99",
+      "reason": "Request matching SQLi signatures: /products?id=1%20UNION%20SELECT%20username,password%20FROM%20users--",
+      "event_count": 3,
+      "sample_urls": [
+        "/products?id=1%20UNION%20SELECT%20username,password%20FROM%20users--",
+        "/login?user=admin'%20OR%201=1--",
+        "/search?q=test';%20DROP%20TABLE%20users;--"
+      ],
+      "threat_intel": {
+        "source": "MOCK (no API key configured)",
+        "malicious_votes": 44,
+        "total_engines": 94,
+        "reputation": "MALICIOUS",
+        "country": "N/A"
+      }
+    }
+  ]
+}
