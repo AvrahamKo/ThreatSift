@@ -1,9 +1,9 @@
-# ThreatSift — Automated Log Parser & Threat Intelligence Enricher
+# ThreatSift - Automated Log Parser & Threat Intelligence Enricher
 
 A lightweight SOC-style detection pipeline in pure Python (no dependencies).
 It parses web server access logs, detects brute-force and SQL injection
 activity with regex-based analysis, enriches flagged IPs via the VirusTotal
-API, and produces a structured JSON alert report — simulating how a SIEM
+API, and produces a structured JSON alert report - simulating how a SIEM
 detection rule + SOAR enrichment playbook works.
 
 ## Features
@@ -24,17 +24,17 @@ python mock_generator.py
 python log_parser.py
 ```
 
-That's it — works offline with mock threat intel out of the box.
+That's it - works offline with mock threat intel out of the box.
 
 ## Live demo mode
 
 Simulates a real-time SOC monitoring scenario. In two terminals:
 
 ```bash
-# Terminal 1 — stream fake traffic (attacks start ~15s in)
+# Terminal 1 - stream fake traffic (attacks start ~15s in)
 python mock_generator.py --stream
 
-# Terminal 2 — watch the log and alert in real time
+# Terminal 2 - watch the log and alert in real time
 python log_parser.py --tail
 ```
 
